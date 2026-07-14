@@ -1,4 +1,10 @@
 package com.naveenkumar.api.endpoints;
 
-public class Endpoints {
+public final class Endpoints
+{
+    private Endpoints()
+    {}
+
+    public static final String AUTH = "/auth";
+    public static final String BOOKING = "/booking";
 }
